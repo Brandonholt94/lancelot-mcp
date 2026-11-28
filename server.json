@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "watch.lancelot/lancelot",
+  "title": "Lancelot",
+  "description": "AI cost and margin per customer. Find who loses you money and approve fixes from chat.",
+  "version": "1.0.0",
+  "websiteUrl": "https://lancelot.watch",
+  "repository": {
+    "url": "https://github.com/Brandonholt94/lancelot-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://app.lancelot.watch/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.lancelot.watch/mcp"
+    }
+  ]
+}
